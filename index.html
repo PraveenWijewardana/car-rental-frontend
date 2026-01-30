@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveWay Rentals</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <i class="fas fa-car"></i>
+                <div>
+                    <h1 class="logo-title">DriveWay Rentals</h1>
+                    <p class="logo-subtitle">Find your perfect ride</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-container">
+                <div class="filter-item">
+                    <label>Search</label>
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Search cars...">
+                    </div>
+                </div>
+                <div class="filter-item">
+                    <label>Category</label>
+                    <select id="categorySelect" onchange="loadByCategory()">
+                        <option value="">All Categories</option>
+                        <option value="sedan">Sedan</option>
+                        <option value="suv">SUV</option>
+                        <option value="sports">Sports</option>
+                    </select>
+                </div>
+                <div class="filter-item">
+                    <label>Transmission</label>
+                    <select id="transmissionSelect">
+                        <option value="">All Types</option>
+                        <option value="automatic">Automatic</option>
+                        <option value="manual">Manual</option>
+                    </select>
+                </div>
+                <div class="filter-item">
+                    <label>Max Price: <span id="priceValue">$5000</span>/day</label>
+                    <input type="range" id="priceRange" min="0" max="5000" value="5000" onchange="loadByPrice()">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section">
+        <div class="container">
+            <p class="results-count">Showing <span id="carCount">6</span> cars</p>
+            
+            <!-- Car Cards -->
+            <div class="car-grid" id="carGrid">
+                <!-- Mercedes-Benz E-Class -->
+                
+            </div>
+        </div>
+    </section>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

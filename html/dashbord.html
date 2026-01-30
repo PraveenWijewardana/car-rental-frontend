@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link rel="stylesheet" href="../css/dashbord.css">
+</head>
+<body>
+    <div class="dashboard">
+        <main class="dash-main">
+            <header class="dash-header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back, manage your rentals at a glance.</p>
+                </div>
+                <div class="dash-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search cars, bookings...">
+                    </div>
+                    <button class="btn-primary">+ Add Booking</button>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Bookings</h3>
+                    <div class="stat-value">1,248</div>
+                    <span class="stat-chip success">+12% this month</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Active Rentals</h3>
+                    <div class="stat-value">86</div>
+                    <span class="stat-chip warning">8 due today</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Available Cars</h3>
+                    <div class="stat-value">214</div>
+                    <span class="stat-chip">24 in service</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Revenue</h3>
+                    <div class="stat-value">$68,420</div>
+                    <span class="stat-chip success">+5.4% weekly</span>
+                </div>
+            </section>
+
+            <section class="dash-grid">
+                <div class="panel">
+                    <div class="panel-head">
+                        <h2>Recent Bookings</h2>
+                        <a href="#" class="panel-link">View all</a>
+                    </div>
+                    <div class="table">
+                        <div class="table-row header">
+                            <span>Customer</span>
+                            <span>Car</span>
+                            <span>Date</span>
+                            <span>Status</span>
+                        </div>
+                        <div class="table-row">
+                            <span>Priya Singh</span>
+                            <span>Hyundai Creta</span>
+                            <span>Jan 28</span>
+                            <span class="badge success">Paid</span>
+                        </div>
+                        <div class="table-row">
+                            <span>Rahul Mehta</span>
+                            <span>Honda City</span>
+                            <span>Jan 27</span>
+                            <span class="badge warning">Pending</span>
+                        </div>
+                        <div class="table-row">
+                            <span>Neha Verma</span>
+                            <span>Mahindra Thar</span>
+                            <span>Jan 26</span>
+                            <span class="badge success">Paid</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-head">
+                        <h2>Fleet Status</h2>
+                        <a href="#" class="panel-link">Manage</a>
+                    </div>
+                    <div class="fleet-list">
+                        <div class="fleet-item">
+                            <div>
+                                <h4>Compact</h4>
+                                <p>64 cars available</p>
+                            </div>
+                            <span class="progress">
+                                <span class="bar" style="width: 72%"></span>
+                            </span>
+                        </div>
+                        <div class="fleet-item">
+                            <div>
+                                <h4>SUV</h4>
+                                <p>28 cars available</p>
+                            </div>
+                            <span class="progress">
+                                <span class="bar" style="width: 58%"></span>
+                            </span>
+                        </div>
+                        <div class="fleet-item">
+                            <div>
+                                <h4>Premium</h4>
+                                <p>12 cars available</p>
+                            </div>
+                            <span class="progress">
+                                <span class="bar" style="width: 38%"></span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+<!-- ///////////////////////////////////////////////////////////////////////////////////////////////// -->
+            <section class="panel add-car">
+                <div class="panel-head">
+                    <h2>Add New Car</h2>
+                    <span class="panel-link">Inventory</span>
+                </div>
+                <form class="car-form">
+                    <div class="form-group">
+                        <label>Brand</label>
+                        <input type="text" placeholder="e.g., Hyundai" id="car-brand">
+                    </div>
+                    <div class="form-group">
+                        <label>Model</label>
+                        <input type="text" placeholder="e.g., Creta" id="car-model">
+                    </div>
+                    <div class="form-group">
+                        <label>Category</label>
+                        <select id="car-category">
+                            <option>Sedan</option>
+                            <option>SUV</option>
+                            <option>Sports</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Transmission</label>
+                        <select id="car-transmission">
+                            <option>Automatic</option>
+                            <option>Manual</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Fuel Type</label>
+                        <select id="car-fuel-type">
+                            <option value="P">Petrol</option>
+                            <option value="D">Diesel</option>
+                            <option value="E">Electric</option>
+                            <option value="H">Hybrid</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Seat Capacity</label>
+                        <input type="number" placeholder="e.g., 5" id="car-seat-capacity">
+                    </div>
+                    <div class="form-group">
+                        <label>Price / Day</label>
+                        <input type="number" placeholder="e.g., 2500" id="car-price-per-day">
+                    </div>
+                    <div class="form-group">
+                        <label>License Plate</label>
+                        <input type="text" placeholder="e.g., DL 3C AT 1234" id="car-license-plate">
+                    </div>
+                    <div class="form-group">
+                        <label>Image URL</label>
+                        <input type="text" placeholder="https://..." id="car-image-url">
+                    </div>
+                    <div class="form-group">
+                        <label>Status</label>
+                        <select id="car-status">
+                            <option>Active</option>
+                        </select>
+                    </div>
+                    <div class="form-actions">
+                        <button type="reset" class="btn-outline">Clear</button>
+                        <button type="submit" class="btn-primary" onclick="addCar();">Save Car</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <aside class="right-panel">
+            <div class="profile-card">
+                <div class="avatar">A</div>
+                <div>
+                    <h3>Aditi Sharma</h3>
+                    <p>Fleet Manager</p>
+                </div>
+                <button class="btn-outline">Edit</button>
+            </div>
+
+            <div class="panel mini">
+                <div class="panel-head">
+                    <h2>Upcoming Pickups</h2>
+                </div>
+                <div class="pickup">
+                    <div>
+                        <h4>Ravi Kumar</h4>
+                        <p>Jan 30 • 10:30 AM</p>
+                    </div>
+                    <span class="badge success">Confirmed</span>
+                </div>
+                <div class="pickup">
+                    <div>
+                        <h4>Sneha Patel</h4>
+                        <p>Jan 30 • 02:00 PM</p>
+                    </div>
+                    <span class="badge warning">Pending</span>
+                </div>
+                <div class="pickup">
+                    <div>
+                        <h4>Sneha Patel</h4>
+                        <p>Jan 30 • 02:00 PM</p>
+                    </div>
+                    <span class="badge warning">Pending</span>
+                </div>
+                <div class="pickup">
+                    <div>
+                        <h4>Sneha Patel</h4>
+                        <p>Jan 30 • 02:00 PM</p>
+                    </div>
+                    <span class="badge warning">Pending</span>
+                </div>
+            </div>
+
+            <div class="panel mini">
+                <div class="panel-head">
+                    <h2>Notifications</h2>
+                </div>
+                <ul class="notify-list">
+                    <li>
+                        <span class="dot success"></span>
+                        Thar service due in 2 days.
+                    </li>
+                    <li>
+                        <span class="dot warning"></span>
+                        3 payments pending approval.
+                    </li>
+                    <li>
+                        <span class="dot"></span>
+                        New booking request from Jaipur.
+                    </li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <script src="../js/dashbord.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
